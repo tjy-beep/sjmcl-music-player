@@ -1,0 +1,11 @@
+{
+  "identifier": "com.local.musicplayer",
+  "name": "SJMCL 音乐播放器",
+  "description": "本地音乐播放器：自动扫描音乐文件夹、歌词显示、进游戏自动暂停、进度记忆、循环随机、倍速与静音",
+  "author": "WorkBuddy",
+  "version": "1.0.0",
+  "minimalLauncherVersion": "1.0.0",
+  "frontend": {
+    "entry": "frontend/index.js"
+  }
+}
